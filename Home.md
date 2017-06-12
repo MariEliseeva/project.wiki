@@ -16,6 +16,7 @@ make test - собирает юнит-тесты<br>
 ### Про pull request
 Работающий код находится на ветке branch_with_project<br>
 Сделан pull request от это ветки к пустой - empty_branch<br>
+(На master branch тоже работающий код, но без pull request)<br>
 <br>
 ## Постановка задачи и идея решения
 #### Постановка задачи:
